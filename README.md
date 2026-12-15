@@ -1,3 +1,8 @@
+> [!WARNING]
+> **Status: Archived.** Standalone vector-memory extraction is retired in favor of workspace-native, trace-backed memory inside [**OmniCoreAgent**](https://github.com/omnirexflora-labs/omnicoreagent).
+>
+> Use the flagship runtime instead: `pip install omnicoreagent` · [Docs](https://docs-omnicoreagent.omnirexfloralabs.com/docs) · [Repository](https://github.com/omnirexflora-labs/omnicoreagent)
+
 # OmniMemory · The Living Brain for Autonomous Agents
 
 <div align="center">
